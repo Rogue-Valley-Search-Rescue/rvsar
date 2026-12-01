@@ -203,7 +203,7 @@ export default function App() {
             <Users className="text-orange-500 mx-auto mb-6" size={48} />
             <h2 className="text-3xl md:text-5xl font-bold text-emerald-950 mb-6">Regional Mutual Aid</h2>
             <p className="text-xl text-stone-600">
-              Our commitment extends beyond Jackson County. We are proud members of the California Oregon Regional Search and Rescue Task Force (CORSAR).
+              Our commitment extends beyond Jackson County. We are proud members of California Oregon Regional Search and Rescue (CORSAR).
             </p>
           </div>
 
@@ -213,8 +213,9 @@ export default function App() {
                 {[
                   'Jackson County', 'Douglas County', 'Josephine County', 
                   'Klamath County', 'Curry County', 'Coos County', 
-                  'Oregon State Police', 'Siskiyou County', 'Del Norte County', 
-                  'Bureau of Land Management', 'US Forest Service'
+                  'Siskiyou County', 'Del Norte County', 'Lake County',
+                  'Modoc County', 'Oregon State Police', 'US Forest Service',
+                  'Bureau of Land Management', 'National Park Service', 'US Coast Guard'
                 ].map((agency, i) => (
                   <div key={i} className="bg-stone-50 p-4 rounded-xl border border-stone-100 text-center flex items-center justify-center shadow-sm hover:shadow-md transition-shadow">
                     <span className="text-sm font-semibold text-emerald-900">{agency}</span>
